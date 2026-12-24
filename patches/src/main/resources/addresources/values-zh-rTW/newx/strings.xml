@@ -248,7 +248,7 @@
     <string name="piko_newx_inline_action_repost">轉發</string>
     <string name="piko_newx_inline_action_like">喜歡</string>
     <string name="piko_newx_inline_action_dislike">不喜歡</string>
-    <string name="piko_newx_inline_action_view_count">查看次數</string>
+    <string name="piko_newx_inline_action_view_count">觀看次數</string>
     <string name="piko_newx_inline_action_bookmark">書籤</string>
     <string name="piko_newx_inline_action_share">分享</string>
     <string name="piko_newx_nav_bar_home">首頁</string>
@@ -321,8 +321,8 @@
     <string name="piko_newx_post_option_like">喜歡</string>
     <string name="piko_newx_post_option_dislike">不喜歡</string>
     <string name="piko_newx_post_option_view_interactions">檢視貼文互動</string>
-    <string name="piko_newx_post_option_view_hidden_replies">查看隱藏的回覆</string>
-    <string name="piko_newx_post_option_view_analytics">查看分析</string>
+    <string name="piko_newx_post_option_view_hidden_replies">觀看隱藏的回覆</string>
+    <string name="piko_newx_post_option_view_analytics">觀看分析</string>
     <string name="piko_newx_post_option_change_reply_permission">變更哪些人可以回覆</string>
     <string name="piko_newx_post_option_add_to_list">加入列表</string>
     <string name="piko_newx_post_option_community_note">社群備註</string>
@@ -495,6 +495,8 @@
     <string name="piko_newx_translation_inline_summary">X 的內嵌翻譯按鈕會使用你選擇的翻譯服務，取代 Grok。若選擇 FxTwitter，此處會改用 Google。</string>
     <string name="piko_newx_translation_translator_title">翻譯服務</string>
     <string name="piko_newx_translation_translator_summary">選擇免費或自訂翻譯服務及目標語言</string>
+    <string name="piko_newx_translation_automatic_title">自動翻譯貼文</string>
+    <string name="piko_newx_translation_automatic_summary">使用您選取的翻譯器與目標語言來翻譯顯示的貼文與引言。會將貼文文字傳送給翻譯服務供應商。FxTwitter 會退回使用 Google。</string>
     <string name="piko_newx_group_bookmark_folders_title">書籤資料夾</string>
     <string name="piko_newx_group_bookmark_folders_summary">無需訂閱 Premium 即可將貼文整理至本機書籤資料夾</string>
     <string name="piko_newx_bookmark_folders_title">書籤資料夾</string>
